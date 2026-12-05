@@ -4,7 +4,7 @@
 
 Agents can work very quickly, but the more they accomplish, the harder it is to keep track of new material that calls for direct editing and verification before it becomes entrenched as project dogma.
 
-Kettle gathers your coding agent's work and curates it in batches with contextual briefs worth reading. When you review, edit, and approve a batch, the Kettle agent records your rulings, learning more about you and your projects through the changes you make each round.
+Kettle gathers your coding agent's work — its hunks, drafts, and replies — into a review queue of curated batches, each with a contextual brief worth reading. When you review, edit, and approve a batch, the Kettle agent records your rulings, learning more about you and your projects through the changes you make each round.
 
 Kettle is free software (MIT). It comes as a command line utility with a browser interface, a standalone desktop app for Mac, a VS Code and Cursor extension, and an experimental terminal UI that can run as a herdr tab.
 
@@ -12,6 +12,8 @@ Kettle is free software (MIT). It comes as a command line utility with a browser
 agent work  →  queue  →  edit, comment, approve  →  finish the batch
                                       human judgment
 ```
+
+That queue is the whole product: a human review queue for agent work, so hunks get read before they reach GitHub — approving records your judgment; it never pushes, merges, or publishes.
 
 Kettle keeps its Desk in ordinary files inside your project. A local Python core serves the same queue to the terminal, desktop app, browser, and editor extension.
 
