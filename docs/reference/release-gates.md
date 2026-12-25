@@ -32,7 +32,7 @@ Manual release evidence (executable checklist: [stranger-path QA](../how-to/stra
 - found or open a real Desk;
 - review, edit, comment, and approve an entry;
 - verify approval does not itself apply or transmit work;
-- sweep and confirm the resulting Desk and Git state;
+- finish the batch (sweep) and confirm the resulting Desk and Git state;
 - inspect the packaged VSIX in VS Code or Cursor;
 - verify repository descriptions, topics, issue forms, licenses, and private vulnerability reporting on GitHub;
 - confirm public copy does not claim unsigned or unpublished artifacts exist.

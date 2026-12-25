@@ -38,6 +38,6 @@ Run the owning repo’s test suite as well (`pytest`, `npm test`, …).
 
 ## Related
 
-- Root [`CONTRIBUTING.md`](../../CONTRIBUTING.md)  
-- [Code of conduct](../../CODE_OF_CONDUCT.md)  
+- Root [`CONTRIBUTING.md`](https://github.com/charlesberret/kettle/blob/main/CONTRIBUTING.md)  
+- [Code of conduct](https://github.com/charlesberret/kettle/blob/main/CODE_OF_CONDUCT.md)  
 - [Release gates](../reference/release-gates.md)  

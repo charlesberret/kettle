@@ -4,7 +4,7 @@ This is a **Later** boundary note, not a ship plan. It exists so a Model Context
 
 Kettle already has a sitting (web, CLI, editor, desktop) and a first-class CLI in `kettle-core`. An MCP bridge is justified only when a **model-host tool** needs the **same Desk** the human will sit with later. It is not a replacement for `kettle` commands, and it is not a sitting.
 
-Linear: [LAB-34](https://linear.app/isruna/issue/LAB-34/mcp-bridge-narrow-desk-aligned-not-a-sitting-replacement). Sequencing: [roadmap](./roadmap.md). Family rules: [architecture](./architecture.md).
+Sequencing: [roadmap](./roadmap.md). Family rules: [architecture](./architecture.md).
 
 ## Use that would justify work
 
@@ -27,7 +27,7 @@ That is a **handoff adapter**, not a review surface.
 
 - Sitting inside the model host (approve, comment-as-ruling, sweep, founding interview, curator chat).
 - Replacing the CLI for humans (`kettle queue`, `kettle add`, `kettle doctor`).
-- Remote or multi-user queues (separate [threat model](./roadmap.md)).
+- Remote or multi-user queues (these need a separate threat model first; see the [roadmap](./roadmap.md)).
 - Autopilot: the producing agent reviewing or applying its own work.
 - A public remote MCP (Linear-style hosted HTTP) in front of a local Desk.
 - Wrapping provider CLIs or holding model API keys.
@@ -48,7 +48,7 @@ Official MCP guidance treats local servers as ordinary child processes, not a sa
 | **Privilege / egress** | Sweep or transmit tools would silently apply or send staged work | No apply, execute, or egress-send tools. Approve remains a bookmark |
 | **Desk exfiltration** | Queue, briefs, comments, and staged egress are project-private | Default to the smallest read set; never dump the whole Desk into model context |
 | **Forked Desk** | Direct file writes bypass core semantics and migrations | All mutations go through `kettle-core` (same functions or localhost contract) |
-| **Unauthenticated second door** | An MCP process that talks to core without the planned per-boot local auth widens the HTTP surface | Write tools wait on that auth design ([roadmap](./roadmap.md) Now). Host/Origin already applies to any HTTP client |
+| **Unauthenticated second door** | An MCP process that talks to core over HTTP is one more caller of the localhost API | It gets no bypass: core's Host/Origin checks and per-boot token apply to it as to any HTTP client |
 | **Remote MCP** | Streamable HTTP or OAuth-hosted MCP moves the Desk off loopback | Local stdio only, spawned by an already-trusted host on the same machine. No bind on `0.0.0.0`, no hosted MCP |
 | **Untrusted spawn** | `npx -y …` / workspace-supplied command strings are an RCE path | Blessed launch is a pinned `kettle` (or venv) binary plus fixed args. No one-click remote config as the install story |
 | **Tool poisoning** | Hidden instructions in tool descriptions steer the host | Keep descriptions short and literal; no “you must also…” prose; review them like code |
@@ -66,7 +66,7 @@ Do not implement until a named model-host workflow has been dogfooded and cannot
 
 - A **thin kit inside `kettle-core`**, in the same spirit as the CLI: one process, core-owned semantics, no forked Desk format.
 - **Local stdio** transport only. The model host already trusted on the machine spawns it.
-- Talk to the Desk through core (in-process APIs or the versioned localhost contract). If HTTP is used, Host/Origin and the future per-boot local token apply; MCP is another client, not a bypass.
+- Talk to the Desk through core (in-process APIs or the versioned localhost contract). If HTTP is used, Host/Origin checks and the per-boot local token apply; MCP is another client, not a bypass.
 - Tool surface, first cut:
 
   | Tool | Direction | Notes |
@@ -92,15 +92,15 @@ Do not implement until a named model-host workflow has been dogfooded and cannot
 
 ### Prerequisites before any write tool
 
-1. Host/Origin validation on the localhost HTTP surface (preview work).
-2. The per-boot local authentication design on the Now roadmap.
+1. Host/Origin validation on the localhost HTTP surface (now in core).
+2. The per-boot local authentication token (now in core).
 3. One written dogfood story: which host, which handoff, why CLI or files failed, and confirmation that a human sitting still happened in web, CLI, or editor.
 
 ### Ownership
 
 | Fact | Authority |
 |---|---|
-| Whether to build at all | This note + a dogfood record in Linear |
+| Whether to build at all | This note + a dogfood record in the issue tracker |
 | Semantics, Desk, contract | `kettle-core` |
 | Host spawn / MCP client UX | The model host, not Kettle |
 | Public story | This repository |
@@ -115,4 +115,4 @@ Core never imports an adapter. If a contract change is required, it lands in cor
 | No named host workflow after preview | Stay **Later**; do not open a repo |
 | Handoff-from-host is real, CLI/files are awkward, sitting stays human | **Build** the kit above, still not a sitting |
 
-This issue is satisfied by the note. Implementation is a later Linear issue with a dogfood pointer, not a follow-on in the same sitting.
+This note does not start implementation. That would be separate work, backed by a written record of the workflow that needs it.

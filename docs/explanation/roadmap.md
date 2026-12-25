@@ -9,13 +9,13 @@ Kettle is already a working review instrument. The immediate work is to make the
 - VS Code and Cursor extension with a packageable VSIX
 - thin macOS desktop shell with clean-core provenance checks
 - independent repositories joined by explicit API and Desk contracts
+- Host and Origin checks on the localhost HTTP surface, plus a per-boot token required on every `/api/` request
+- `kettle migrate`, which migrates eligible old Setsweep Desks and, where applicable, the old registry to Kettle paths (a dry run unless you pass `--apply`)
 
 ## Now: trustworthy public preview
 
 - Verify editable and wheel installs on supported Python releases.
-- Finish Host and Origin validation for the localhost HTTP surface.
-- Add a per-boot local authentication design before widening integrations.
-- Run a stranger-path dogfood pass: install, found a Desk, review an entry, comment, approve, and sweep without maintainer-only knowledge ([checklist](../how-to/stranger-path-qa.md)).
+- Run a stranger-path dogfood pass: install, found a Desk, review an entry, comment, approve, and finish the batch without maintainer-only knowledge ([checklist](../how-to/stranger-path-qa.md)).
 - Define curator excellence around the recommended [Hybrid Desk Notebook](./curator-frameworks.md) and run improvement work against the [curator scoring benchmark](../reference/curator-scoring.md).
 - Finish repository descriptions, topics, issue routing, and private vulnerability reporting.
 - Make the source repositories public only when their cross-repository links and clone instructions work without authentication.
@@ -25,9 +25,8 @@ Kettle is already a working review instrument. The immediate work is to make the
 - Publish the core through a repeatable Python package channel.
 - Publish the VS Code/Cursor extension after live-host smoke testing.
 - Add signed and notarized macOS builds only when desktop updates are operationally supportable.
-- Add an explicit, dry-run-first migration command for Setsweep registries and `.setsweep/` Desks.
 - Stabilize API and Desk contracts at version `1` after real adapter use.
-- Keep CLI and plugin agent chat on one core spine (protocol, copy, errors); see the [chat signature inventory](../reference/chat-signature-inventory.md).
+- Keep CLI and plugin agent chat on one core spine (protocol, copy, errors); see the August 2026 [chat signature inventory](https://github.com/charlesberret/kettle/blob/main/docs/reference/chat-signature-inventory.md).
 
 ## Later: evidence-led adapters
 
@@ -41,7 +40,7 @@ Kettle is already a working review instrument. The immediate work is to make the
 
 1. The Desk is ordinary, inspectable files.
 2. Approve records a ruling; it is not outward execution.
-3. Sweep applies rulings under explicit policy.
+3. Finish batch (sweep) applies rulings under explicit policy.
 4. Egress stages; Kettle does not silently transmit.
 5. Core owns semantics and adapters remain thin.
 6. Breaking contracts advance versions and ship with migrations.

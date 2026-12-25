@@ -52,12 +52,17 @@ Hybrid already clears 4.2 as a simulated prototype. The stretch to 4.5 should fo
 
 ## How to regenerate
 
+**Warning:** `run` deletes its output folder before writing. With no `--output`, it replaces both `curator_lab/results/latest/` and the committed `curator_lab/results/baseline/`, including the independent scoring files in them. To try a run without losing anything, write to a new temporary folder. Copy the command whole: the `&&` and `${OUT:?}` stop the run if no folder was made, because an empty `--output` would delete the current folder.
+
 ```sh
-python3 -m curator_lab.harness run --all
-python3 -m curator_lab.harness report
+OUT=$(mktemp -d) &&
+python3 -m curator_lab.harness run --all --output "${OUT:?}"
+python3 -m curator_lab.harness report --input "$OUT/scores.json"
 ```
 
-Artifacts: `curator_lab/results/latest/` and committed `curator_lab/results/baseline/`.
+Leave out `--output` only when you mean to replace the committed baseline.
+
+The example above writes to `$OUT`. A run without `--output` replaces `curator_lab/results/latest/` and the committed `curator_lab/results/baseline/`.
 
 ## Independent scoring
 

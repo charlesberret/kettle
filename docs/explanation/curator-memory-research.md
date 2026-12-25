@@ -1,6 +1,6 @@
 # Curator memory research
 
-Kettle's curator is not a publisher, an autonomous merge bot, or a general assistant. It is a local-first review desk: agent work becomes entries, entries get briefs and tags, the reviewer reads, edits, comments, approves, and later sweeps. Memory should improve that loop without hiding control.
+Kettle's curator is not a publisher, an autonomous merge bot, or a general assistant. It is the AI agent that prepares entries, briefs and tags for the reviewer at a local-first review desk: agent work becomes entries, entries get briefs and tags, the reviewer reads, edits, comments, approves, and later sweeps. Memory should improve that loop without hiding control.
 
 The hard design problem is therefore not "how do we remember everything?" It is: how does the curator become familiar enough to reduce repeated explanation while keeping every consequential preference visible, revisable, and grounded in the ordinary files of the Desk?
 

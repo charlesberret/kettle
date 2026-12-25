@@ -2,7 +2,7 @@
 
 **Goal:** Run the automated Kettle family gates and interpret the report.
 
-**Assumes:** You have this product-home checkout and sibling repos where relevant (`kettle-core`, `kettle-vscode`, optionally `kettle-desktop` / legacy names).
+**Assumes:** You have this product-home checkout and checkouts of `kettle-core`, `kettle-vscode` and `kettle-desktop`. The script looks for them beside this one; set `KETTLE_CORE`, `KETTLE_VSCODE` or `KETTLE_DESKTOP` to point elsewhere. It reports a FAIL if any is missing.
 
 ## Steps
 
@@ -16,7 +16,7 @@ cd /path/to/kettle
 2. Optional:
 
 ```sh
-./scripts/release-ready.sh --strict      # non-zero exit if a required gate fails
+./scripts/release-ready.sh --strict      # non-zero exit if a required gate fails (without it, the exit status is 0 even with FAIL lines)
 ./scripts/release-ready.sh --require-live  # also require core on :4242
 ```
 

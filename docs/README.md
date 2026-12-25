@@ -2,6 +2,18 @@
 
 Kettle is a local-first review desk — a human review queue for work made with coding and writing agents. The product story is [explanation/product-home](./explanation/product-home.md). A first pass is [tutorials/first-sitting](./tutorials/first-sitting.md).
 
+## Words used in these pages
+
+| Word | Meaning |
+|------|---------|
+| **Desk** | The ordinary files Kettle keeps for one project, in `.kettle/` inside that project (`.setsweep/` for Desks made under Kettle's earlier name, Setsweep). |
+| **Sitting** | One session of reviewing at the Desk. The **web sitting** is the browser interface. |
+| **Entry** | One file in the review queue, usually with a **brief**, a short note giving its context. |
+| **Curator** (also the **Kettle agent**) | The AI agent that prepares entries, briefs and tags for you. |
+| **Founding** | The first-time setup of a project's Desk. In the web sitting this is normally an interview, a proposal you approve, then the first queue. |
+| **Finish batch** (also **sweep**) | The step that closes a round of review. The button says **Finish batch**; some commands and design notes say sweep. |
+| **Viewport** | A way of looking at the same Desk: web, terminal, editor or desktop app. |
+
 The rest of this tree follows **[Diátaxis](https://diataxis.fr/)**: four kinds of documentation for four needs. Keep them distinct — do not mix a tutorial’s hand-holding with reference tables, or turn an explanation into a command dump.
 
 ```text
@@ -38,7 +50,7 @@ The rest of this tree follows **[Diátaxis](https://diataxis.fr/)**: four kinds 
 | Run the curator evaluation lab | [how-to/run-curator-eval](./how-to/run-curator-eval.md) |
 | Check whether we can ship a preview | [how-to/check-release-readiness](./how-to/check-release-readiness.md) |
 | Know commit message shape | [reference/commit-conventions](./reference/commit-conventions.md) |
-| See CLI × plugin chat gaps | [reference/chat-signature-inventory](./reference/chat-signature-inventory.md) |
+| See CLI × plugin chat gaps (August 2026 snapshot) | [reference/chat-signature-inventory](https://github.com/charlesberret/kettle/blob/main/docs/reference/chat-signature-inventory.md) |
 | See sequencing | [explanation/roadmap](./explanation/roadmap.md) |
 | Understand a later MCP bridge (not a sitting) | [explanation/mcp-bridge](./explanation/mcp-bridge.md) |
 | Plan a soft release (names, channels, buzz) | [explanation/soft-release](./explanation/soft-release.md) |

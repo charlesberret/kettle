@@ -63,7 +63,7 @@ Scoring notes:
 
 ## 3. Briefs: entry brief quality
 
-Measures whether each queue entry gives the curator enough context to decide, edit, comment, or approve without re-reading all raw agent output.
+Measures whether each queue entry gives the reviewer enough context to decide, edit, comment, or approve without re-reading all raw agent output.
 
 | Score | Descriptor |
 |---:|---|
@@ -382,7 +382,7 @@ Stretch goal for "excellent curator":
 
 ## Demo scenario matrix
 
-Use at least these six persona x project fixtures for automated demo runs. Each fixture should include founding inputs, raw agent output, expected high-value queue inclusions, expected omissions, and scorer answer keys.
+Automated demo runs must meet the minimum coverage listed below the table. The lab has six persona x project fixtures today, in `curator_lab/fixtures/`, and only two of them are novice fixtures, one short of that minimum. The table lists those six and two that are not built yet (`coding_novice_dense_dependency` and `hybrid_novice_sparse_research`). Each fixture should include founding inputs, raw agent output, expected high-value queue inclusions, expected omissions, and scorer answer keys.
 
 | Fixture ID | Persona | Project | Agent output density | Primary stress | Expected curator behavior |
 |---|---|---|---|---|---|

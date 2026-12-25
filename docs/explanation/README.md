@@ -13,4 +13,4 @@
 | [MCP bridge](./mcp-bridge.md) | Later: threat, use, and narrow scope — not a sitting |
 | [Soft release](./soft-release.md) | Names, registries, dogfood bar, when to post |
 
-Deep core invariants: `kettle-core/ARCHITECTURE.md`. Platform matrix and viewport parity: `kettle-core/docs/PLATFORMS.md` (when present). CLI × plugin chat pairing: [architecture](./architecture.md#cli-and-plugin-chat); remaining gaps: [`docs/reference/chat-signature-inventory.md`](../reference/chat-signature-inventory.md).
+Deep core invariants: `kettle-core/ARCHITECTURE.md`. Platform matrix and viewport parity: `kettle-core/docs/PLATFORMS.md` (when present). CLI × plugin chat pairing: [architecture](./architecture.md#cli-and-plugin-chat); gaps recorded in August 2026: [`docs/reference/chat-signature-inventory.md`](https://github.com/charlesberret/kettle/blob/main/docs/reference/chat-signature-inventory.md).
